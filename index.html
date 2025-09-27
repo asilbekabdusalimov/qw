@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./fonts/all.min.css">
+    <title>Portfolio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        .container{
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        :root{
+            --cian: #00EEFF;
+            --poppins: "Poppins", sans-serif;
+        }
+        @media (max-width: 768px){
+            .nav__list{
+                position: absolute;
+                top: 0;
+                right: 0;
+                padding: 20px 45px;
+                height: 100vh;
+                background: #1F242D;
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+                transform: translateY(-100%);
+                transition: transform 0.3s ease-in-out;
+                box-shadow: -10px 0 15px rgba(0,0,0,0.1);
+            }
+            #menu:checked ~ .nav__list{
+                transform: translateY(0);
+            }        
+        }
+    </style>
+</head>
+<body class="bg-[#1F242D] font-[var(--poppins)]">
+    
+    <header class="text-white">
+        <div class="container">
+            <div class="flex justify-between p-5">
+                <a href="" class="text-2xl font-bold">
+                    Portfolio
+                </a>
+                <input type="checkbox" class="hidden" name="" id="menu">
+                <label for="menu" class="md:hidden block">
+                    <i class="fas fa-bars text-2xl cursor-pointer text-white"></i>
+                </label>
+                <div class="flex gap-7 nav__list">
+                    <label for="menu" class="md:hidden block">
+                        <i class="fas fa-times text-2xl cursor-pointer"></i>
+                    </label>
+                    <a href="" class="hover:text-[var(--cian)] transition">Home</a>
+                    <a href="" class="hover:text-[var(--cian)] transition">About</a>
+                    <a href="" class="hover:text-[var(--cian)] transition">Services</a>
+                    <a href="" class="hover:text-[var(--cian)] transition">Portfolio</a>
+                    <a href="" class="hover:text-[var(--cian)] transition">Contact</a>
+                </div>
+            </div>
+            <div class="lg:flex-row flex justify-between items-center w-full gap-7 flex-col">
+                <div class="md:max-w-[540px] w-full flex flex-col ms:gap-5 md:items-center">
+                    <span class="xl:text-[32px] text-[18px] font-bold lg:text-[28px] sm:text-[22px]">Hello It's Me</span>
+                    <h1 class="xl:text-[56px] text-[24px] leading-[73px] font-bold lg:text-[48px] sm:text-[38px]">John Kendric</h1>
+                    <span class="text-[18px] xl:text-[32px] lg:text-[28px] sm:text-[22px]">And I'm a <b class="text-[var(--cian)]">Frontend Develo|</b></span>
+                    <p class="">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae nulla libero labore exercitationem, iste iusto unde eos.</p>
+                   
+
+                    <div class="flex gap-5 mt-5">
+                        <a class="text-[var(--cian)] transition hover:text-white w-[40px] h-[40px] border px-2 py-1 rounded-full flex items-center justify-center hover:bg-[var(--cian)]" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="text-[var(--cian)] transition hover:text-white w-[40px] h-[40px] border px-2 py-1 rounded-full flex items-center justify-center hover:bg-[var(--cian)]" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="text-[var(--cian)] transition hover:text-white w-[40px] h-[40px] border px-2 py-1 rounded-full flex items-center justify-center hover:bg-[var(--cian)]" href=""><i class="fab fa-instagram"></i></a>
+                        <a class="text-[var(--cian)] transition hover:text-white w-[40px] h-[40px] border px-2 py-1 rounded-full flex items-center justify-center hover:bg-[var(--cian)]" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <a class="mt-[20px] w-[155px] h-[45px] rounded-full bg-[var(--cian)] text-[#323946] flex items-center justify-center shadow-md shadow-cyan-500/50"  href="">Download CV</a>
+                </div>
+                <img class="lg:w-[400px] xl:w-[440px] sm:w-full-2 mx-auto" src="./images/person.png" alt="">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section>
+                <h2 class="text-white text-[45px] font-bold my-10 text-center">
+                    Our <span class="text-[var(--cian)]">Services</span>
+                </h2>
+                <div class="flex items-center justify-between gap-5 md:flex-row flex-col sm:flex-wrap sm:justify-center">
+                    <div class="w-[360px] bg-[#323946] border border-[#1F242D] rounded-[15px] py-5 px-8 text-white flex flex-col items-center gap-5">
+                        <img class="w-[50px]" src="./images/code.png" alt="">
+                        <h3 class="text-[26px]">Web Development</h3>
+                        <p class="text-center">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti itaque, molestiae accusantium enim iste sequi doloremque aperiam?</p>
+                        <a class="w-[150px] h-[45px] rounded-full bg-[var(--cian)] text-[#323946] flex items-center justify-center shadow-md shadow-cyan-500/50"  href="">Read More</a>
+                    </div>
+                    <div class="w-[360px] bg-[#323946] border border-[#1F242D] rounded-[15px] py-5 px-8 text-white flex flex-col items-center gap-5">
+                        <img class="w-[50px]" src="./images/code.png" alt="">
+                        <h3 class="text-[26px]">Web Development</h3>
+                        <p class="text-center">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti itaque, molestiae accusantium enim iste sequi doloremque aperiam?</p>
+                        <a class="w-[150px] h-[45px] rounded-full bg-[var(--cian)] text-[#323946] flex items-center justify-center shadow-md shadow-cyan-500/50"  href="">Read More</a>
+                    </div>
+                    <div class="w-[360px] bg-[#323946] border border-[#1F242D] rounded-[15px] py-5 px-8 text-white flex flex-col items-center gap-5">
+                        <img class="w-[50px]" src="./images/code.png" alt="">
+                        <h3 class="text-[26px]">Web Development</h3>
+                        <p class="text-center">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti itaque, molestiae accusantium enim iste sequi doloremque aperiam?</p>
+                        <a class="w-[150px] h-[45px] rounded-full bg-[var(--cian)] text-[#323946] flex items-center justify-center shadow-md shadow-cyan-500/50"  href="">Read More</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <section class="py-12 bg-[#323946] my-10">
+            <h2 class="text-white text-[45px] font-bold my-10 text-center">
+                Latest <span class="text-[var(--cian)]">Project</span>
+            </h2>
+            <div class="container grid lg:grid-cols-3 lg:grid-rows-2 gap-5 md:grid-cols-2 mx-auto">
+                <div class="rounded-[20px]">
+                    <img class="rounded-[20px] md:object-cover md:w-full w-full/2 mx-auto " src="./images/grid__img.jpg.png" alt="">
+                </div>
+                <div class="rounded-[20px]">
+                    <img class="rounded-[20px] md:object-cover md:w-full w-full/2 mx-auto" src="./images/grid__img.jpg.png" alt="">
+                </div>
+                <div class="rounded-[20px]">
+                    <img class="rounded-[20px] md:object-cover md:w-full w-full/2 mx-auto" src="./images/grid__img.jpg.png" alt="">
+                </div>
+                <div class="rounded-[20px]">
+                    <img class="rounded-[20px] md:object-cover md:w-full w-full/2 mx-auto" src="./images/grid__img.jpg.png" alt="">
+                </div>
+                <div class="rounded-[20px]">
+                    <img class="rounded-[20px] md:object-cover md:w-full w-full/2 mx-auto" src="./images/grid__img.jpg.png" alt="">
+                </div>
+                <div class="rounded-[20px]">
+                    <img class="rounded-[20px] md:object-cover md:w-full w-full/2 mx-auto" src="./images/grid__img.jpg.png" alt="">
+                </div>
+            </div>
+        </section>
+        <section class="py-12">
+            <div class="container">
+                <h2 class="text-white text-[45px] font-bold mb-10 text-center">
+                    Contact <span class="text-[var(--cian)]">Me!</span>
+                </h2>
+                <form action="" class="flex flex-col gap-5 items-center text-white mx-auto max-w-[700px]">
+                    <div class="flex gap-5 w-full justify-between">
+                        <input class="bg-[#323946] rounded-[8px] py-2 px-4 w-full" type="text" placeholder="Full Name">
+                        <input class="bg-[#323946] rounded-[8px] py-2 px-4 w-full" type="email" placeholder="Email Address">
+                    </div>
+                    <div class="flex gap-5 w-full justify-between">
+                        <input class="bg-[#323946] rounded-[8px] py-2 px-4 w-full" type="tel" placeholder="Mobile Number">
+                        <input class="bg-[#323946] rounded-[8px] py-2 px-4 w-full" type="text" placeholder="Email Subject">
+                    </div>
+                    <textarea class="bg-[#323946] rounded-[8px] py-2 px-4 w-full" name="" id="" rows="7" cols="60" placeholder="Your message"></textarea>
+                    <a class="w-[186px] h-[45px] rounded-full bg-[var(--cian)] text-[#323946] flex items-center justify-center shadow-md shadow-cyan-500/50"  href="">Send Message</a>
+                </form>
+            </div>
+        </section>
+    </main>
+<footer class="text-white py-5 bg-[#323946]">
+    <div class="container flex items-center justify-between">
+        <p>Copyright © 2023 by Codehal | All Rights Reserved.</p>
+        <a href="" class="w-[40px] h-[40px] bg-[var(--cian)] px-2 py-1 rounded-md flex items-center justify-center ">
+            <i class="fas fa-arrow-up"></i>
+        </a>
+    </div>
+</footer>
+
+
+</body>
+</html>
